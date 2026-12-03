@@ -181,6 +181,30 @@ class SvgTests(unittest.TestCase):
             self.assertIn("No language data yet", svg)
             self.assertIn("No current streak", svg)
 
+    def test_banner_embeds_the_leaf_once_and_places_three_copies(self):
+        self.assertIsNotNone(CFG.leaf)
+        for theme in gen.THEMES:
+            svg = gen.render_banner_svg(CFG, theme)
+            self.assert_svg(svg)
+            self.assertEqual(svg.count("data:image/png;base64,"), 1)
+            self.assertEqual(svg.count('<use href="#leaf"'), 3)
+            self.assertNotIn("file:", svg)
+
+    def test_banner_without_an_image(self):
+        cfg = copy.deepcopy(CFG)
+        cfg.leaf = None
+        svg = gen.render_banner_svg(cfg, "dark")
+        self.assert_svg(svg)
+        self.assertNotIn("<use", svg)
+
+    def test_png_size(self):
+        data = (ROOT / "assets" / "ginkgo-leaf.png").read_bytes()
+        width, height = gen.png_size(data)
+        self.assertGreater(width, 0)
+        self.assertGreater(height, 0)
+        with self.assertRaises(ValueError):
+            gen.png_size(b"GIF89a" + bytes(40))
+
     def test_banner_escapes_text(self):
         cfg = copy.deepcopy(CFG)
         cfg.name, cfg.tagline, cfg.chips = "A & <B>", ["x < y"], ["c&d"]

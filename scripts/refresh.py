@@ -27,12 +27,14 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import base64
 import datetime as dt
 import html
 import json
 import math
 import os
 import re
+import struct
 import sys
 import time
 import tomllib
@@ -55,16 +57,14 @@ THEMES: dict[str, dict[str, str]] = {
     "dark": {
         "bg": "#0f141a", "bg2": "#18202a", "border": "#2a3340",
         "text": "#e6edf3", "muted": "#9aa4b1", "accent": "#e8b84a",
-        "leaf_hi": "#f5d473", "leaf_lo": "#c98a16", "vein": "#7a5208",
-        "stem": "#8a6a2e", "grain": "#e8b84a",
+        "glow": "0.16", "grain": "#e8b84a",
         "chip_bg": "#1b232d", "chip_border": "#34404e", "chip_text": "#d7dee6",
         "bar": "#e8b84a", "track": "#222b36", "other_lang": "#6e7681",
     },
     "light": {
         "bg": "#fffcf5", "bg2": "#f5eddd", "border": "#e4d8c2",
         "text": "#1f2328", "muted": "#59636e", "accent": "#9a6700",
-        "leaf_hi": "#f2c94c", "leaf_lo": "#c4860c", "vein": "#8a5a00",
-        "stem": "#9c7a3c", "grain": "#8a5f22",
+        "glow": "0.12", "grain": "#8a5f22",
         "chip_bg": "#ffffff", "chip_border": "#ddd0b8", "chip_text": "#3b434c",
         "bar": "#c98f0f", "track": "#efe6d4", "other_lang": "#afb8c1",
     },
@@ -100,6 +100,7 @@ class Config:
     name: str
     timezone: str = "UTC"
     eyebrow: str = ""
+    leaf: Picture | None = None
     tagline: list[str] = field(default_factory=list)
     chips: list[str] = field(default_factory=list)
     featured_repo: str = ""
@@ -145,6 +146,7 @@ def load_config(path: Path) -> Config:
         eyebrow=banner.get("eyebrow", ""),
         tagline=list(tagline),
         chips=list(banner.get("chips", [])),
+        leaf=load_picture(path.parent / banner["image"]) if banner.get("image") else None,
         featured_repo=featured.get("repo", ""),
         adr_path=featured.get("adr_path", "docs/adr").strip("/"),
         ci_workflow=featured.get("ci_workflow", ""),
@@ -724,60 +726,41 @@ def render_stats_svg(a: Activity, theme: str) -> str:
 BANNER_W, BANNER_H = 1000, 260
 
 
-def ginkgo_leaf(r: float) -> tuple[str, list[str]]:
-    """Outline path and vein paths of a ginkgo leaf.
-
-    The leaf's base (where the stem joins) is at 0,0 and the blade fans
-    upward to radius r, with a notch in the middle of the outer edge.
-    """
-    lo, hi = 26.0, 154.0  # Fan spread, in degrees from the +x axis.
-
-    def radius(deg: float) -> float:
-        k = 1 + 0.02 * math.sin(math.radians(deg) * 23)  # Wavy outer edge.
-        d = abs(deg - 90)
-        if d < 9:
-            k *= 1 - 0.28 * (1 - d / 9)  # The notch that splits the leaf in two.
-        for end in (lo, hi):  # Round off the two outer corners.
-            e = abs(deg - end)
-            if e < 16:
-                k *= 1 - 0.12 * (1 - e / 16) ** 2
-        return r * k
-
-    def point(deg: float, rr: float) -> tuple[float, float]:
-        return rr * math.cos(math.radians(deg)), -rr * math.sin(math.radians(deg))
-
-    steps = 96
-    edge = [point(deg, radius(deg)) for deg in
-            (hi - (hi - lo) * i / steps for i in range(steps + 1))]
-    (lx, ly), (rx, ry) = edge[0], edge[-1]
-    d = [f"M0 0 Q{fmt(lx * 0.35)} {fmt(ly * 0.62)} {fmt(lx)} {fmt(ly)}"]
-    d += [f"L{fmt(x)} {fmt(y)}" for x, y in edge[1:]]
-    d.append(f"Q{fmt(rx * 0.35)} {fmt(ry * 0.62)} 0 0Z")
-
-    veins = []
-    for i in range(1, 30):
-        deg = hi - (hi - lo) * i / 30
-        x0, y0 = point(deg, r * 0.05)
-        x1, y1 = point(deg, radius(deg) * 0.96)
-        # Each vein bends slightly, like the forked veins of a real leaf.
-        mx, my = point(deg + (90 - deg) * 0.06, radius(deg) * 0.5)
-        veins.append(f"M{fmt(x0)} {fmt(y0)}Q{fmt(mx)} {fmt(my)} {fmt(x1)} {fmt(y1)}")
-    return " ".join(d), veins
+@dataclass
+class Picture:
+    """A PNG ready to embed in an SVG. Images inside an SVG shown as a README
+    image can't load other files, so the picture travels inside as data."""
+    data_uri: str
+    width: int
+    height: int
 
 
-def _leaf(theme: dict[str, str], ident: str, r: float, stem: float) -> list[str]:
-    outline, veins = ginkgo_leaf(r)
-    sw = max(r * 0.035, 1.2)
-    return [
-        f'<path d="M0 0C{fmt(r * 0.02)} {fmt(stem * 0.4)} {fmt(r * 0.1)} {fmt(stem * 0.75)} '
-        f'{fmt(r * 0.06)} {fmt(stem)}" fill="none" stroke="{theme["stem"]}" '
-        f'stroke-width="{fmt(sw)}" stroke-linecap="round"/>',
-        f'<clipPath id="clip-{ident}"><path d="{outline}"/></clipPath>',
-        f'<path d="{outline}" fill="url(#leaf)"/>',
-        f'<g clip-path="url(#clip-{ident})" fill="none" stroke="{theme["vein"]}" '
-        f'stroke-width="{fmt(max(r / 110, 0.5))}" stroke-opacity="0.35">'
-        + "".join(f'<path d="{v}"/>' for v in veins) + "</g>",
-    ]
+def png_size(data: bytes) -> tuple[int, int]:
+    """Width and height from a PNG's header, without an imaging library."""
+    if data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
+        raise ValueError("the banner image must be a PNG file")
+    width, height = struct.unpack(">II", data[16:24])
+    return width, height
+
+
+def load_picture(path: Path) -> Picture:
+    data = path.read_bytes()
+    width, height = png_size(data)
+    if len(data) > 150_000:
+        warn(f"{path.name} is {len(data) // 1000} KB and is embedded in both banners. "
+             "Crop it to the leaf and resize it to about 600 px wide to keep the README fast.")
+    return Picture("data:image/png;base64," + base64.b64encode(data).decode("ascii"),
+                   width, height)
+
+
+def _place_leaf(pic: Picture, height: float, anchor: str) -> str:
+    """A copy of the leaf, `height` tall, positioned so that 0,0 is either the
+    bottom of its stem ("base") or its middle ("center"). Animations rotate
+    around 0,0."""
+    width = height * pic.width / pic.height
+    y = -height if anchor == "base" else -height / 2
+    return (f'<use href="#leaf" x="{fmt(-width / 2)}" y="{fmt(y)}" '
+            f'width="{fmt(width)}" height="{fmt(height)}"/>')
 
 
 def _grain(theme: dict[str, str]) -> list[str]:
@@ -825,9 +808,13 @@ def render_banner_svg(cfg: Config, theme: str) -> str:
     add(f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0" stop-color="{t["bg"]}"/><stop offset="1" stop-color="{t["bg2"]}"/>'
         "</linearGradient>")
-    add(f'<linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">'
-        f'<stop offset="0" stop-color="{t["leaf_hi"]}"/><stop offset="1" stop-color="{t["leaf_lo"]}"/>'
-        "</linearGradient>")
+    add('<radialGradient id="glow">'
+        f'<stop offset="0" stop-color="{t["accent"]}" stop-opacity="{t["glow"]}"/>'
+        f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></radialGradient>')
+    pic = cfg.leaf
+    if pic:
+        add(f'<symbol id="leaf" viewBox="0 0 {pic.width} {pic.height}">'
+            f'<image width="{pic.width}" height="{pic.height}" href="{pic.data_uri}"/></symbol>')
     add("</defs>")
     add(f'<rect x="0.5" y="0.5" width="{BANNER_W - 1}" height="{BANNER_H - 1}" rx="14" '
         f'fill="url(#bg)" stroke="{t["border"]}"/>')
@@ -836,17 +823,17 @@ def render_banner_svg(cfg: Config, theme: str) -> str:
     add('<g clip-path="url(#card)">')
     p.extend(_grain(t))
 
-    # Leaves: one large on a stem, two small ones drifting. Each outer group places
-    # the leaf; the inner group animates around the leaf's base at 0,0.
-    add('<g transform="translate(852 214) rotate(-10)"><g class="sway">')
-    p.extend(_leaf(t, "big", 112, 70))
-    add("</g></g>")
-    add('<g transform="translate(722 88) rotate(38)"><g class="drift">')
-    p.extend(_leaf(t, "small", 30, 18))
-    add("</g></g>")
-    add('<g transform="translate(958 74) rotate(-48)"><g class="drift2">')
-    p.extend(_leaf(t, "tiny", 20, 12))
-    add("</g></g>")
+    # Leaves: one large on its stem, swaying from the stem's end below the edge,
+    # and two small ones drifting. Each outer group places a leaf; the inner
+    # group animates it around 0,0.
+    if pic:
+        add('<circle cx="808" cy="128" r="190" fill="url(#glow)"/>')
+        add('<g transform="translate(846 274) rotate(-8)"><g class="sway">'
+            + _place_leaf(pic, 238, "base") + "</g></g>")
+        add('<g transform="translate(652 64) rotate(-28)"><g class="drift">'
+            + _place_leaf(pic, 50, "center") + "</g></g>")
+        add('<g transform="translate(962 190) rotate(34)"><g class="drift2">'
+            + _place_leaf(pic, 36, "center") + "</g></g>")
     add("</g>")
 
     # Text
