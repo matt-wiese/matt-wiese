@@ -1,3 +1,40 @@
+# --- Generator ---------------------------------------------------------------
+# Stats cards from a local run. In CI they're published to the `output` branch.
 build/
 __pycache__/
 *.pyc
+
+# --- Terraform -----------------------------------------------------------------
+# Provider downloads (recreated by `terraform init`)
+.terraform/
+# State can contain secrets and must never be committed.
+*.tfstate
+*.tfstate.*
+# Saved plans can contain secrets too.
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Secrets never go in .tfvars files, but these names catch the usual mistakes.
+*.secret.tfvars
+*.local.tfvars
+# Note: .terraform.lock.hcl IS committed. It pins provider checksums.
+
+# --- Environment files and keys ---------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+
+# --- Operating system and editors ------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
