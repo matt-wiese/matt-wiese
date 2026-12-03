@@ -1,0 +1,1961 @@
+{
+ "_comment": "Saved API responses for tests and offline previews. 'featured' is a snapshot of matt-wiese/ginkgo-leaf (December 2026). The activity numbers in 'user' are made up.",
+ "user": {
+  "login": "matt-wiese",
+  "repositories": {
+   "nodes": [
+    {
+     "name": "ginkgo-leaf",
+     "isArchived": false,
+     "stargazerCount": 0,
+     "languages": {
+      "edges": [
+       {
+        "size": 48200,
+        "node": {
+         "name": "HCL",
+         "color": "#844FBA"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "gh-test",
+     "isArchived": false,
+     "stargazerCount": 1,
+     "languages": {
+      "edges": [
+       {
+        "size": 6100,
+        "node": {
+         "name": "HCL",
+         "color": "#844FBA"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "CloudSkills",
+     "isArchived": false,
+     "stargazerCount": 1,
+     "languages": {
+      "edges": [
+       {
+        "size": 14300,
+        "node": {
+         "name": "HCL",
+         "color": "#844FBA"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "Complete-JS",
+     "isArchived": false,
+     "stargazerCount": 1,
+     "languages": {
+      "edges": [
+       {
+        "size": 21800,
+        "node": {
+         "name": "JavaScript",
+         "color": "#f1e05a"
+        }
+       },
+       {
+        "size": 9400,
+        "node": {
+         "name": "HTML",
+         "color": "#e34c26"
+        }
+       },
+       {
+        "size": 5200,
+        "node": {
+         "name": "CSS",
+         "color": "#663399"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "JS",
+     "isArchived": false,
+     "stargazerCount": 0,
+     "languages": {
+      "edges": [
+       {
+        "size": 8700,
+        "node": {
+         "name": "JavaScript",
+         "color": "#f1e05a"
+        }
+       },
+       {
+        "size": 2100,
+        "node": {
+         "name": "HTML",
+         "color": "#e34c26"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "Udacity",
+     "isArchived": false,
+     "stargazerCount": 1,
+     "languages": {
+      "edges": [
+       {
+        "size": 6900,
+        "node": {
+         "name": "JavaScript",
+         "color": "#f1e05a"
+        }
+       },
+       {
+        "size": 3300,
+        "node": {
+         "name": "HTML",
+         "color": "#e34c26"
+        }
+       },
+       {
+        "size": 2200,
+        "node": {
+         "name": "CSS",
+         "color": "#663399"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "name": "matt-wiese.github.io",
+     "isArchived": false,
+     "stargazerCount": 1,
+     "languages": {
+      "edges": [
+       {
+        "size": 4100,
+        "node": {
+         "name": "JavaScript",
+         "color": "#f1e05a"
+        }
+       },
+       {
+        "size": 6800,
+        "node": {
+         "name": "HTML",
+         "color": "#e34c26"
+        }
+       },
+       {
+        "size": 3900,
+        "node": {
+         "name": "CSS",
+         "color": "#663399"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "contributionsCollection": {
+   "totalCommitContributions": 195,
+   "totalPullRequestContributions": 13,
+   "totalPullRequestReviewContributions": 0,
+   "totalIssueContributions": 4,
+   "restrictedContributionsCount": 0,
+   "contributionCalendar": {
+    "totalContributions": 263,
+    "weeks": [
+     {
+      "contributionDays": [
+       {
+        "date": "2025-11-30",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-03",
+        "contributionCount": 2
+       },
+       {
+        "date": "2025-12-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-06",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2025-12-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-09",
+        "contributionCount": 1
+       },
+       {
+        "date": "2025-12-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-13",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2025-12-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-18",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-20",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2025-12-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-23",
+        "contributionCount": 1
+       },
+       {
+        "date": "2025-12-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-26",
+        "contributionCount": 2
+       },
+       {
+        "date": "2025-12-27",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2025-12-28",
+        "contributionCount": 1
+       },
+       {
+        "date": "2025-12-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2025-12-30",
+        "contributionCount": 1
+       },
+       {
+        "date": "2025-12-31",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-03",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-01-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-10",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-01-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-12",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-15",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-01-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-17",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-01-18",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-19",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-20",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-01-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-24",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-01-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-26",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-28",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-01-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-30",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-01-31",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-02-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-05",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-02-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-07",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-02-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-13",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-02-14",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-02-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-18",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-20",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-02-21",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-02-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-02-28",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-03-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-03",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-03-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-06",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-03-07",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-03-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-10",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-03-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-12",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-03-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-14",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-03-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-18",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-03-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-21",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-03-22",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-03-23",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-03-24",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-03-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-28",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-03-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-30",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-03-31",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-03",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-04-04",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-04-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-11",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-04-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-18",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-04-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-25",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-04-26",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-04-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-28",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-04-30",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-02",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-05-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-04",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-05-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-08",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-05-09",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-05-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-16",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-05-17",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-05-18",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-05-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-22",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-05-23",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-05-24",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-05-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-27",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-05-28",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-05-30",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-05-31",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-04",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-06-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-06",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-06-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-13",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-06-14",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-06-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-18",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-06-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-20",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-06-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-23",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-06-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-27",
+        "contributionCount": 1
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-06-28",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-06-30",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-07-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-03",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-07-04",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-07-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-11",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-07-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-18",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-07-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-22",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-25",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-07-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-28",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-07-30",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-07-31",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-01",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-08-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-08",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-08-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-11",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-08-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-13",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-08-14",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-15",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-08-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-18",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-22",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-08-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-24",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-27",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-28",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-08-29",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-08-30",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-08-31",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-02",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-05",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-09-06",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-09-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-10",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-09-11",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-09-12",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-09-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-14",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-09-15",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-09-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-17",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-09-18",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-19",
+        "contributionCount": 3
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-09-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-21",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-09-22",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-09-23",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-24",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-09-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-26",
+        "contributionCount": 1
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-09-27",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-09-28",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-09-30",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-01",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-10-02",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-10-03",
+        "contributionCount": 1
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-10-04",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-06",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-07",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-09",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-10",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-10-11",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-12",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-10-13",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-10-14",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-15",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-16",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-10-17",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-10-18",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-10-19",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-20",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-21",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-22",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-10-23",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-10-24",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-10-25",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-26",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-27",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-28",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-10-29",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-10-30",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-10-31",
+        "contributionCount": 3
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-11-01",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-02",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-11-03",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-04",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-05",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-06",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-07",
+        "contributionCount": 0
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-11-08",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-09",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-11-10",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-11",
+        "contributionCount": 2
+       },
+       {
+        "date": "2026-11-12",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-13",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-14",
+        "contributionCount": 2
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-11-15",
+        "contributionCount": 1
+       },
+       {
+        "date": "2026-11-16",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-17",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-18",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-11-19",
+        "contributionCount": 0
+       },
+       {
+        "date": "2026-11-20",
+        "contributionCount": 8
+       },
+       {
+        "date": "2026-11-21",
+        "contributionCount": 14
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-11-22",
+        "contributionCount": 9
+       },
+       {
+        "date": "2026-11-23",
+        "contributionCount": 11
+       },
+       {
+        "date": "2026-11-24",
+        "contributionCount": 8
+       },
+       {
+        "date": "2026-11-25",
+        "contributionCount": 11
+       },
+       {
+        "date": "2026-11-26",
+        "contributionCount": 3
+       },
+       {
+        "date": "2026-11-27",
+        "contributionCount": 11
+       },
+       {
+        "date": "2026-11-28",
+        "contributionCount": 3
+       }
+      ]
+     },
+     {
+      "contributionDays": [
+       {
+        "date": "2026-11-29",
+        "contributionCount": 4
+       },
+       {
+        "date": "2026-11-30",
+        "contributionCount": 11
+       },
+       {
+        "date": "2026-12-01",
+        "contributionCount": 4
+       },
+       {
+        "date": "2026-12-02",
+        "contributionCount": 9
+       },
+       {
+        "date": "2026-12-03",
+        "contributionCount": 11
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "featured": {
+  "name": "ginkgo-leaf",
+  "url": "https://github.com/matt-wiese/ginkgo-leaf",
+  "description": "Handmade wooden pet urns; storefront, AWS infrastructure (Terraform), and runbooks, built in public",
+  "homepageUrl": "https://ginkgo-leaf.com",
+  "defaultBranchRef": {
+   "name": "main"
+  },
+  "readme": {
+   "text": "# Ginkgo Leaf\n\nHandmade wooden pet urns from Edmonds, Washington, and the production stack behind the shop, built in public as a hands-on full-stack and SRE project.\n\n[![CI](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml)\n\n> **Status:** GitHub setup now compeleted (December 2026). Nothing is for sale yet.\n\n## What's in this repository\n\n| Path | What it is |\n|---|---|\n| `infra/github/` | Terraform that manages this repository's own settings: branch rules, deployment environments, Actions permissions, security features |\n| `docs/adr/` | Architecture decision records: what was decided, and why |\n| `.github/` | CI workflow, Dependabot, pull request template, code owners |\n\nComing next: `infra/aws/` (accounts, networking, hosting), `web/` (React storefront) and `api/` (Node API).\n\n## Architecture (planned)\n\n```\nCustomer \u2500\u2500\u25b6 CloudFront \u2500\u2500\u25b6 S3: React + TypeScript storefront\n                 \u2502\n                 \u2514\u2500\u2500 /api \u2500\u2500\u25b6 Load balancer \u2500\u2500\u25b6 ECS Fargate: Node + TypeScript API \u2500\u2500\u25b6 RDS PostgreSQL\n                                                    \u2502\n                                                    \u251c\u2500\u2500\u25b6 Stripe Checkout (hosted payment page)\n                                                    \u2502      \u2514\u2500\u2500 webhook back to the API when paid\n                                                    \u2514\u2500\u2500\u25b6 SES (order emails)\n```\n\n- Separate AWS accounts for `staging` and `production`, managed with AWS Organizations.\n- Everything is defined in Terraform and deployed by GitHub Actions, which gets short-lived AWS credentials through OIDC. No AWS keys are stored anywhere.\n- Monitoring with CloudWatch: dashboards, alarms, and a scheduled canary that walks through checkout.\n\n## How a change gets made\n\n1. Create a branch from `main` and make the change.\n2. Open a pull request. CI must pass (the `ci-passed` check).\n3. Squash-merge. `main` accepts no direct pushes, force pushes or deletion.\n4. Deployments to `production` wait for manual approval.\n\n## Roadmap\n\n- [ ] **December: foundations.** GitHub, AWS accounts, Terraform state, DNS, a \"coming soon\" page\n- [ ] **January: the app.** Storefront and API skeleton; staging infrastructure\n- [ ] **February: orders end to end.** Checkout, webhooks, order emails in staging; production stood up\n- [ ] **March: reliability.** SLOs, alerting, canaries, runbooks, restore drills, game days\n- [ ] **April: launch**\n\n## Decisions\n\n- [ADR 0001: Record architecture decisions](docs/adr/0001-record-architecture-decisions.md)\n- [ADR 0002: Public monorepo on GitHub Free](docs/adr/0002-public-monorepo-on-github-free.md)\n- [ADR 0003: Application stack](docs/adr/0003-application-stack.md)\n- [ADR 0004: Rename the project to Ginkgo Leaf ](docs/adr/0004-rename-to-ginkgo-leaf.md)\n\n## Security\n\nSee [SECURITY.md](SECURITY.md) to report a vulnerability.\n"
+  },
+  "adrs": {
+   "entries": [
+    {
+     "name": "0001-record-architecture-decisions.md",
+     "path": "docs/adr/0001-record-architecture-decisions.md",
+     "object": {
+      "text": "# 1. Record architecture decisions\n\n- **Status:** Accepted\n- **Date:** 2026-11-24\n\n## Context\n\nOver the next months many decisions get made: which services, which trade-offs, what to leave out. Months later it's hard to remember why something is the way it is, and \"why did you choose X?\" is a common interview question.\n\n## Decision\n\nRecord each significant decision as a short Markdown file in `docs/adr/`, numbered in order, using this layout:\n\n- **Status:** Proposed, Accepted, or Superseded by ADR N\n- **Context:** the situation and the forces at play\n- **Decision:** what was chosen\n- **Consequences:** what gets easier, what gets harder, and what it costs\n\nADRs aren't edited after they're accepted. If a decision changes, write a new ADR that supersedes the old one.\n\n## Consequences\n\n- Reasoning is kept next to the code and reviewed in pull requests like code.\n- Writing one takes 10 to 15 minutes per decision.\n"
+     }
+    },
+    {
+     "name": "0002-public-monorepo-on-github-free.md",
+     "path": "docs/adr/0002-public-monorepo-on-github-free.md",
+     "object": {
+      "text": "# 2. Public monorepo on GitHub Free\n\n- **Status:** Accepted\n- **Date:** 2026-11-24\n\n## Context\n\nThe project needs source control, CI/CD, branch protection, and a manual approval step before production deploys. It's also meant to show full-stack and SRE skills to future employers.\n\nOn GitHub Free, private repositories don't get protected branches or deployment protection rules (manual approvals). Public repositories get both, plus GitHub Actions on standard runners at no cost, plus secret scanning and push protection.\n\nGitHub Pro ($4/month) adds protected branches to private repositories, but deployment approvals for private repositories still need Enterprise.\n\n## Decision\n\n- One **public** repository (a monorepo) holds the storefront, the API, all Terraform, and the docs.\n- Stay on **GitHub Free**.\n- Manage the repository's own settings with Terraform (`infra/github/`), so protections are reviewed and reproducible.\n\n## Consequences\n\n- The full feature set is available at no cost, and the repository doubles as a portfolio.\n- Anything committed is public. That's acceptable because:\n  - no long-lived credentials exist (GitHub Actions gets AWS credentials through OIDC),\n  - Terraform state and customer data are never stored in git,\n  - secret scanning, push protection and a local gitleaks hook all guard against leaks.\n- AWS account IDs and resource names will be visible. AWS doesn't treat account IDs as secret, but they're passed in as variables where practical.\n- A monorepo means one place for issues, one CI pipeline, and changes that touch the app and its infrastructure together land in one pull request.\n- No code license is chosen yet, so by default all rights are reserved. Revisit if others ever want to reuse the code.\n"
+     }
+    },
+    {
+     "name": "0003-application-stack.md",
+     "path": "docs/adr/0003-application-stack.md",
+     "object": {
+      "text": "# 3. Application stack\n\n- **Status:** Accepted\n- **Date:** 2026-11-24\n\n## Context\n\nThe shop sells a small line of wooden pet urns, priced to cover costs. The project's main goal is hands-on full-stack and SRE experience with tools that are widely used in industry, running a real production site on AWS managed by Terraform.\n\nCustomers are often grieving. A lost order confirmation or a broken checkout causes real distress, which makes reliability a genuine requirement, not an exercise.\n\n## Decision\n\n| Layer | Choice | Why |\n|---|---|---|\n| Storefront | React + TypeScript (Vite), static files on S3 behind CloudFront | The most widely used front-end stack; static hosting is cheap and fast |\n| API | Node.js + TypeScript in Docker, on ECS Fargate behind an Application Load Balancer | One language across the stack; containers, load balancers and VPC networking are core SRE skills |\n| Database | PostgreSQL on RDS | The most widely used database; teaches backups, restores, and migrations |\n| Payments | Stripe Checkout + webhooks, Stripe Tax for Washington sales tax | A hosted payment page keeps card data off our servers; webhooks are a pattern reused across many services |\n| Email | Amazon SES | Order confirmations and status updates |\n| Admin login | Amazon Cognito | Protects the order-management page |\n| Infrastructure | Terraform, deployed from GitHub Actions through OIDC | Infrastructure as code with no stored cloud keys |\n| AWS accounts | AWS Organizations: management, staging and production accounts | Mistakes in staging can't touch production; cost and access are separated per account |\n| Monitoring | CloudWatch logs, metrics, alarms, Synthetics canaries | Built in, enough for SLOs and alerting at this size |\n\nEngraving text is collected on the product page (with a live preview), stored in PostgreSQL, and linked to the Stripe payment by order ID.\n\n## Consequences\n\n- Rough running cost: $45\u201365/month for production, about the same for staging while it's running. Staging is torn down when not in use.\n- Not covered by AWS's new-account credits, because the AWS account already exists.\n- These infrastructure costs are treated as the cost of learning. Urn prices cover materials, packaging, shipping and Stripe fees only.\n- A serverless design (Lambda + DynamoDB) would be cheaper but would skip networking, containers and relational database operations, which the project specifically wants to practice.\n"
+     }
+    },
+    {
+     "name": "0004-rename-to-ginkgo-leaf.md",
+     "path": "docs/adr/0004-rename-to-ginkgo-leaf.md",
+     "object": {
+      "text": "# 5. Rename the project to Ginkgo Leaf\n\n- **Status:** Accepted\n- **Date:** 2026-11-30\n\n## Context\n\nThe shop is launching as Ginkgo Leaf, at ginkgo-leaf.com. The domain is already registered, with a Route 53 hosted zone. Until now the project, the repository and the plans used \"Made in Edmonds\" and madeinedmonds.com. No AWS resources carrying the old name exist yet.\n\n## Decision\n\nUse `ginkgo-leaf` wherever a name appears: the GitHub repository, the Terraform state bucket, AWS account names, resource tags, and the site domain `ginkgo-leaf.com`. ADRs 0001\u20130004 keep their original wording, because they record what was decided at the time.\n\n## Consequences\n\n- Renaming now is cheap. The state bucket and AWS accounts don't exist yet, and an S3 bucket's name can never be changed once it's created.\n- GitHub redirects the old repository URL, but local clones should update their remote, and older documents still mention madeinedmonds.\n- madeinedmonds.com is no longer needed. Decide whether to let it expire (turn off auto-renew in Route 53) and delete its hosted zone, which costs $0.50 a month.\n"
+     }
+    }
+   ]
+  },
+  "pullRequests": {
+   "nodes": [
+    {
+     "number": 13,
+     "title": "infra: store bootstrap state in S3",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/13",
+     "mergedAt": "2026-12-03T04:14:09Z"
+    },
+    {
+     "number": 12,
+     "title": "infra: block SSE-C uploads on the state bucket",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/12",
+     "mergedAt": "2026-12-03T02:16:23Z"
+    },
+    {
+     "number": 11,
+     "title": "infra: add Terraform state bucket",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/11",
+     "mergedAt": "2026-12-03T01:45:11Z"
+    },
+    {
+     "number": 10,
+     "title": "chore: general commenting updates",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/10",
+     "mergedAt": "2026-12-02T23:01:22Z"
+    },
+    {
+     "number": 9,
+     "title": "chore: captilization, other doc updates",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/9",
+     "mergedAt": "2026-12-01T04:09:47Z"
+    },
+    {
+     "number": 8,
+     "title": "infra: rename the repository to ginkgo-leaf",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/8",
+     "mergedAt": "2026-12-01T03:40:41Z"
+    },
+    {
+     "number": 7,
+     "title": "docs: rename the project to Ginkgo Leaf",
+     "url": "https://github.com/matt-wiese/ginkgo-leaf/pull/7",
+     "mergedAt": "2026-12-01T02:36:19Z"
+    }
+   ]
+  }
+ }
+}

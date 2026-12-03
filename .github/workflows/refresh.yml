@@ -1,0 +1,115 @@
+# Refresh: redraws the header banner, the stats cards and the "Now building"
+# section of README.md from live GitHub data.
+#
+# When it runs: every six hours, on a push to main that changes the generator
+# or its settings, and by hand from the Actions tab ("Run workflow").
+#
+# Where the results go:
+#   - README.md and assets/ are committed to main, but only when they changed.
+#     Nothing in them depends on the clock, so most runs commit nothing.
+#   - The stats cards change at least daily ("as of" date), so they live on the
+#     `output` branch: one commit, replaced on each run, never merged. main's
+#     history stays a record of real changes.
+
+name: Refresh
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # Off the hour: scheduled runs at :00 are often delayed.
+  push:
+    branches: [main]
+    paths:
+      - profile.toml
+      - scripts/**
+      - .github/workflows/refresh.yml
+  workflow_dispatch:
+
+# Write access is needed to commit README changes and push the output branch.
+# Pushes made with this token don't start other workflow runs, so a refresh
+# commit can't trigger another refresh.
+permissions:
+  contents: write
+
+# One refresh at a time. A newer one waits instead of cancelling a run that
+# may be halfway through pushing.
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: refresh
+    # Only main is published. A manual run from another branch still generates
+    # (useful for testing) but the publish steps below are skipped.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+
+      - name: Generate
+        id: generate
+        # Each part of the profile fails on its own and keeps its last good
+        # version. Carry on and publish whatever succeeded; the last step turns
+        # the run red so a failure still gets noticed.
+        continue-on-error: true
+        env:
+          # The workflow's own token sees public activity only. To count
+          # private work, save a fine-grained personal access token (read-only,
+          # with access to the repositories to count) as the PROFILE_TOKEN
+          # secret. See docs/how-it-works.md.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/refresh.py --out build
+
+      - name: Commit README and banner changes to main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          if git diff --cached --quiet; then
+            echo "README.md and assets/ are unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh generated profile sections"
+          # If main moved while this ran (you pushed), rebase onto it and retry.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; rebasing onto the latest main."
+            git pull --rebase origin main
+          done
+          echo "::error::Could not push to main after 3 attempts."
+          exit 1
+
+      - name: Publish stats cards to the output branch
+        if: github.ref == 'refs/heads/main' && hashFiles('build/stats-dark.svg', 'build/stats-light.svg') != ''
+        run: |
+          set -euo pipefail
+          # Build the commit straight from the two files with git plumbing: no
+          # branch switching, and the checkout's credentials are reused.
+          dark=$(git hash-object -w build/stats-dark.svg)
+          light=$(git hash-object -w build/stats-light.svg)
+          tree=$(printf '100644 blob %s\tstats-dark.svg\n100644 blob %s\tstats-light.svg\n' \
+            "$dark" "$light" | git mktree)
+
+          # Skip the push when the cards are byte-for-byte what's already published.
+          if git fetch --quiet --depth=1 origin output 2>/dev/null \
+            && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            echo "Stats cards are unchanged; nothing to publish."
+            exit 0
+          fi
+
+          commit=$(git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit-tree "$tree" -m "Stats cards, generated $(date -u +%Y-%m-%dT%H:%MZ)")
+          git push --force origin "$commit:refs/heads/output"
+          echo "Published stats cards as $commit."
+
+      - name: Fail the run if part of the refresh failed
+        if: steps.generate.outcome == 'failure'
+        run: |
+          echo "::error::Part of the refresh failed (see the Generate step and the run summary). Everything that succeeded was published."
+          exit 1

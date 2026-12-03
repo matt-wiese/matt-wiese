@@ -1,0 +1,10 @@
+# The generator uses only the Python standard library, so the workflows'
+# actions are the only dependencies to keep current.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: "ci"

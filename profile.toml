@@ -1,0 +1,39 @@
+# Settings for scripts/refresh.py. Change the profile here, not in the code.
+#
+# After a push to main that touches this file, the Refresh workflow redraws the
+# header banner and the generated README sections and commits them back.
+# Check a change locally first with:  python3 scripts/refresh.py --offline
+
+[profile]
+login = "matt-wiese"
+name = "Matt Wiese"
+timezone = "America/Los_Angeles"  # Dates on the profile are shown in this zone.
+
+[banner]
+eyebrow = "~/matt-wiese"
+# One or two lines. Keep each under about 60 characters so it clears the leaf.
+tagline = [
+  "Building Ginkgo Leaf in public:",
+  "a real shop on AWS, run like production.",
+]
+# Drawn as small monospace chips under the tagline, like repository topics.
+chips = ["terraform", "aws", "github-actions", "sre", "typescript"]
+
+[featured]
+# The "Now building" section. The script reads this repository's README:
+#   - a quoted "> **Status:** ..." line
+#   - "## Roadmap" with "- [ ]" / "- [x]" items, each starting with **bold title.**
+# and the numbered ADRs in adr_path. Both are optional; a missing part is skipped.
+repo = "matt-wiese/ginkgo-leaf"
+adr_path = "docs/adr"
+ci_workflow = "ci.yml"      # Shows its status badge. Set to "" to hide.
+show_description = false    # The intro paragraph in README.md already covers it.
+adrs_to_show = 3
+pull_requests_to_show = 3
+
+[stats]
+# Languages are measured across your own public, non-fork repositories.
+languages_to_show = 5
+exclude_languages = []      # e.g. ["Makefile", "Dockerfile"]
+exclude_repos = []          # e.g. ["microsoft-365-docs"]
+include_archived = false

@@ -1,0 +1,53 @@
+# CI: runs on every pull request and every push to main.
+#
+# Same shape as ginkgo-leaf: `ci-passed` at the bottom is the single check to
+# require in a ruleset. To add a check later, add a job and list it in
+# `ci-passed.needs`.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Unit tests (offline, against tests/fixtures)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Banner matches profile.toml and README has its markers
+        # Fix locally with: python3 scripts/refresh.py --offline
+        run: python3 scripts/refresh.py --check
+
+  ci-passed:
+    name: ci-passed
+    if: always()
+    needs: [test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Fail if any required job failed or was cancelled
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: |
+          echo "One or more required jobs did not succeed: ${{ toJSON(needs) }}"
+          exit 1
+      - name: All required jobs passed
+        run: echo "All required jobs passed."
