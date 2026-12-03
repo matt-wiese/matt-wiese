@@ -18,6 +18,10 @@ tagline = [
 ]
 # Drawn as small monospace chips under the tagline, like repository topics.
 chips = ["terraform", "aws", "github-actions", "sre", "typescript"]
+# The leaf on the right: a PNG with a transparent background, cropped to the
+# leaf with the stem's end at the bottom middle. It's embedded in the banner,
+# so keep it small (about 600 px wide). Remove this line for a text-only banner.
+image = "assets/ginkgo-leaf.png"
 
 [featured]
 # The "Now building" section. The script reads this repository's README:
