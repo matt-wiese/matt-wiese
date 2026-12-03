@@ -1,0 +1,46 @@
+# Quick checks that run on your machine every time you `git commit`, so
+# problems are caught before CI. Same hooks as ginkgo-leaf, minus
+# no-commit-to-branch: in this repository, committing to main is normal
+# (docs/adr/0001-let-the-refresh-workflow-push-to-main.md).
+#
+#   pre-commit install        # once per clone
+#   pre-commit autoupdate     # bump the hook versions below
+#   pre-commit run --all-files
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ["--maxkb=500"]
+      - id: detect-private-key
+
+  # Scans staged changes for secrets (API keys, tokens) before they're committed.
+  # GitHub push protection is the second line of defense.
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.4
+    hooks:
+      - id: gitleaks
+
+  - repo: local
+    hooks:
+      # Uses the terraform already installed on your machine.
+      - id: terraform-fmt
+        name: terraform fmt
+        entry: terraform fmt -recursive
+        language: system
+        pass_filenames: false
+        files: \.tf$
+
+      # The same offline tests CI runs, only when the generator or its inputs change.
+      - id: profile-tests
+        name: profile tests
+        entry: python3 -m unittest discover -s tests
+        language: system
+        pass_filenames: false
+        files: ^(scripts/|tests/|profile\.toml|README\.md|assets/)

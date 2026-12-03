@@ -20,6 +20,7 @@ on:
     branches: [main]
     paths:
       - profile.toml
+      - assets/*.png
       - scripts/**
       - .github/workflows/refresh.yml
   workflow_dispatch:

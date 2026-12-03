@@ -1,0 +1,4 @@
+# Code owners are asked to review pull requests that touch their files, so
+# you're automatically added as reviewer on Dependabot's PRs.
+
+*   @matt-wiese

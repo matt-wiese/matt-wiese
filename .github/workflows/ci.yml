@@ -1,8 +1,8 @@
 # CI: runs on every pull request and every push to main.
 #
-# Same shape as ginkgo-leaf: `ci-passed` at the bottom is the single check to
-# require in a ruleset. To add a check later, add a job and list it in
-# `ci-passed.needs`.
+# Same shape as ginkgo-leaf: `ci-passed` at the bottom is the gate job that
+# only passes when every other job did. To add a check later, add a job and
+# list it in `ci-passed.needs`.
 
 name: CI
 
@@ -10,11 +10,13 @@ on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch:
+  workflow_dispatch: # Lets you run it by hand from the Actions tab.
 
+# Least privilege: jobs can read the code and nothing else.
 permissions:
   contents: read
 
+# A newer push to the same branch cancels the run still going for the old one.
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -28,7 +30,7 @@ jobs:
       - name: Check out the code
         uses: actions/checkout@v7
         with:
-          persist-credentials: false
+          persist-credentials: false # The job never pushes, so don't keep a token around.
 
       - name: Unit tests (offline, against tests/fixtures)
         run: python3 -m unittest discover -s tests -v
@@ -37,10 +39,45 @@ jobs:
         # Fix locally with: python3 scripts/refresh.py --offline
         run: python3 scripts/refresh.py --check
 
+  terraform:
+    name: terraform
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "1.17.2" # Same as ginkgo-leaf; keep in step with `terraform version`.
+          terraform_wrapper: false
+
+      - name: Check formatting
+        # Fails if any .tf file isn't formatted. Fix locally with: terraform fmt -recursive
+        run: terraform fmt -check -recursive -diff
+
+      - name: Validate every Terraform root module
+        # A root module is any folder under infra/ that has a versions.tf.
+        # -backend=false: validation needs no state and no credentials.
+        run: |
+          set -euo pipefail
+          for dir in $(find infra -name versions.tf -exec dirname {} \; | sort -u); do
+            echo "::group::terraform validate $dir"
+            terraform -chdir="$dir" init -backend=false -input=false
+            terraform -chdir="$dir" validate
+            echo "::endgroup::"
+          done
+
+  # Gate job: the one check to require if you ever add a status-check rule.
+  # It runs even if a job above failed (`if: always()`), and fails unless
+  # every job in `needs` succeeded.
   ci-passed:
     name: ci-passed
     if: always()
-    needs: [test]
+    needs: [test, terraform]
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
