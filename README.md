@@ -18,7 +18,7 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 ### Now building: [Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf) [![CI](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml)
 
-> **Status:** GitHub setup now compeleted (December 2026). Nothing is for sale yet.
+> **Status:** GitHub setup now completed (December 2026). Nothing is for sale yet.
 
 **Roadmap** · 0 of 5 milestones done
 
@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#13 infra: store bootstrap state in S3](https://github.com/matt-wiese/ginkgo-leaf/pull/13)<br><sub>merged Dec 2, 2026</sub>
-- [#12 infra: block SSE-C uploads on the state bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/12)<br><sub>merged Dec 2, 2026</sub>
-- [#11 infra: add Terraform state bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/11)<br><sub>merged Dec 2, 2026</sub>
+- [#19 infra: publish the Google Workspace DKIM key](https://github.com/matt-wiese/ginkgo-leaf/pull/19)<br><sub>merged Dec 3, 2026</sub>
+- [#18 infra: deliver mail to Google Workspace (MX, SPF)](https://github.com/matt-wiese/ginkgo-leaf/pull/18)<br><sub>merged Dec 3, 2026</sub>
+- [#17 infra: add Google Workspace domain verification record](https://github.com/matt-wiese/ginkgo-leaf/pull/17)<br><sub>merged Dec 3, 2026</sub>
 
 </td>
 </tr>
