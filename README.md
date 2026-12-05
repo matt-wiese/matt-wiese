@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#19 infra: publish the Google Workspace DKIM key](https://github.com/matt-wiese/ginkgo-leaf/pull/19)<br><sub>merged Dec 3, 2026</sub>
-- [#18 infra: deliver mail to Google Workspace (MX, SPF)](https://github.com/matt-wiese/ginkgo-leaf/pull/18)<br><sub>merged Dec 3, 2026</sub>
-- [#17 infra: add Google Workspace domain verification record](https://github.com/matt-wiese/ginkgo-leaf/pull/17)<br><sub>merged Dec 3, 2026</sub>
+- [#23 infra: add the Workloads organizational unit x2](https://github.com/matt-wiese/ginkgo-leaf/pull/23)<br><sub>merged Dec 4, 2026</sub>
+- [#22 infra: add the Workloads organizational unit](https://github.com/matt-wiese/ginkgo-leaf/pull/22)<br><sub>merged Dec 4, 2026</sub>
+- [#21 infra: adopt the AWS organization and enable SCPs](https://github.com/matt-wiese/ginkgo-leaf/pull/21)<br><sub>merged Dec 4, 2026</sub>
 
 </td>
 </tr>
