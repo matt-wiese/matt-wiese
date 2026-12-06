@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
+- [ADR 0005: Manage Google Workspace by hand, not with Terraform](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0005-manage-gws-by-hand.md)<br><sub>Accepted · Dec 5, 2026</sub>
 - [ADR 0004: Rename the project to Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0004-rename-to-ginkgo-leaf.md)<br><sub>Accepted · Nov 30, 2026</sub>
 - [ADR 0003: Application stack](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0003-application-stack.md)<br><sub>Accepted · Nov 24, 2026</sub>
-- [ADR 0002: Public monorepo on GitHub Free](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0002-public-monorepo-on-github-free.md)<br><sub>Accepted · Nov 24, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#23 infra: add the Workloads organizational unit x2](https://github.com/matt-wiese/ginkgo-leaf/pull/23)<br><sub>merged Dec 4, 2026</sub>
-- [#22 infra: add the Workloads organizational unit](https://github.com/matt-wiese/ginkgo-leaf/pull/22)<br><sub>merged Dec 4, 2026</sub>
-- [#21 infra: adopt the AWS organization and enable SCPs](https://github.com/matt-wiese/ginkgo-leaf/pull/21)<br><sub>merged Dec 4, 2026</sub>
+- [#26 infra: add guardrail SCPs to the Workloads OU](https://github.com/matt-wiese/ginkgo-leaf/pull/26)<br><sub>merged Dec 5, 2026</sub>
+- [#25 infra: create the staging and production accounts](https://github.com/matt-wiese/ginkgo-leaf/pull/25)<br><sub>merged Dec 5, 2026</sub>
+- [#24 docs: ADR 0005, manage Google Workspace by hand](https://github.com/matt-wiese/ginkgo-leaf/pull/24)<br><sub>merged Dec 5, 2026</sub>
 
 </td>
 </tr>
