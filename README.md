@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#34 infra: bump hashicorp/aws from 6.74.0 to 6.75.0 in /infra/aws/bootstrap](https://github.com/matt-wiese/ginkgo-leaf/pull/34)<br><sub>merged Dec 7, 2026</sub>
-- [#33 chore: readme](https://github.com/matt-wiese/ginkgo-leaf/pull/33)<br><sub>merged Dec 6, 2026</sub>
-- [#32 chore: adding adr for 2 accounts within org](https://github.com/matt-wiese/ginkgo-leaf/pull/32)<br><sub>merged Dec 6, 2026</sub>
+- [#39 Store production bootstrap state in its own bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/39)<br><sub>merged Dec 7, 2026</sub>
+- [#38 Add production state bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/38)<br><sub>merged Dec 7, 2026</sub>
+- [#37 Store staging bootstrap state in its own bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/37)<br><sub>merged Dec 7, 2026</sub>
 
 </td>
 </tr>
