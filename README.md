@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#39 Store production bootstrap state in its own bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/39)<br><sub>merged Dec 7, 2026</sub>
-- [#38 Add production state bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/38)<br><sub>merged Dec 7, 2026</sub>
-- [#37 Store staging bootstrap state in its own bucket](https://github.com/matt-wiese/ginkgo-leaf/pull/37)<br><sub>merged Dec 7, 2026</sub>
+- [#42 infra: add staging certificate validated through the DNS role](https://github.com/matt-wiese/ginkgo-leaf/pull/42)<br><sub>merged Dec 8, 2026</sub>
+- [#43 ci: validate only root modules in CI](https://github.com/matt-wiese/ginkgo-leaf/pull/43)<br><sub>merged Dec 8, 2026</sub>
+- [#41 infra: add static-site module with private bucket and CloudFront](https://github.com/matt-wiese/ginkgo-leaf/pull/41)<br><sub>merged Dec 8, 2026</sub>
 
 </td>
 </tr>
