@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#42 infra: add staging certificate validated through the DNS role](https://github.com/matt-wiese/ginkgo-leaf/pull/42)<br><sub>merged Dec 8, 2026</sub>
-- [#43 ci: validate only root modules in CI](https://github.com/matt-wiese/ginkgo-leaf/pull/43)<br><sub>merged Dec 8, 2026</sub>
-- [#41 infra: add static-site module with private bucket and CloudFront](https://github.com/matt-wiese/ginkgo-leaf/pull/41)<br><sub>merged Dec 8, 2026</sub>
+- [#47 infra: add GitHub OIDC deploy role for staging](https://github.com/matt-wiese/ginkgo-leaf/pull/47)<br><sub>merged Dec 10, 2026</sub>
+- [#46 infra: add security headers and noindex on staging](https://github.com/matt-wiese/ginkgo-leaf/pull/46)<br><sub>merged Dec 10, 2026</sub>
+- [#45 infra: build site bucket policy inline to avoid deferred reads](https://github.com/matt-wiese/ginkgo-leaf/pull/45)<br><sub>merged Dec 10, 2026</sub>
 
 </td>
 </tr>
