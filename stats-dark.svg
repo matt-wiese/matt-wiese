@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity, last 12 months</title>
+<desc id="desc">125 contributions: 61 commits, 59 pull requests, 2 reviews, 0 issues. Current streak 2 days, longest 7 days.</desc>
+<style>.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-variant-numeric:tabular-nums}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="839" height="305" rx="12" fill="#0f141a" stroke="#2a3340"/>
+<text class="m" x="28" y="38" font-size="12" letter-spacing="1.2" fill="#9aa4b1">LAST 12 MONTHS ON GITHUB</text>
+<text class="s" x="812" y="38" font-size="12" text-anchor="end" fill="#9aa4b1">as of Dec 12, 2026</text>
+<text class="s" x="28" y="98" font-size="42" font-weight="700" fill="#e8b84a">125</text>
+<text class="s" x="28" y="121" font-size="14" fill="#9aa4b1">contributions</text>
+<text class="s" x="28" y="158" font-size="16" font-weight="600" style="font-variant-numeric:normal" fill="#e6edf3">2-day streak</text>
+<text class="s" x="28" y="180" font-size="13" fill="#9aa4b1">longest: 7 days</text>
+<text class="s" x="262" y="76" font-size="14" fill="#9aa4b1">Commits</text>
+<text class="s" x="462" y="76" font-size="14" font-weight="600" text-anchor="end" fill="#e6edf3">61</text>
+<text class="s" x="262" y="102" font-size="14" fill="#9aa4b1">Pull requests</text>
+<text class="s" x="462" y="102" font-size="14" font-weight="600" text-anchor="end" fill="#e6edf3">59</text>
+<text class="s" x="262" y="128" font-size="14" fill="#9aa4b1">PR reviews</text>
+<text class="s" x="462" y="128" font-size="14" font-weight="600" text-anchor="end" fill="#e6edf3">2</text>
+<text class="s" x="262" y="154" font-size="14" fill="#9aa4b1">Issues</text>
+<text class="s" x="462" y="154" font-size="14" font-weight="600" text-anchor="end" fill="#e6edf3">0</text>
+<text class="s" x="262" y="180" font-size="14" fill="#9aa4b1">Stars earned</text>
+<text class="s" x="462" y="180" font-size="14" font-weight="600" text-anchor="end" fill="#e6edf3">5</text>
+<line x1="487" y1="58" x2="487" y2="186" stroke="#2a3340"/>
+<text class="s" x="512" y="76" font-size="14" fill="#9aa4b1">Top languages</text>
+<clipPath id="bar"><rect x="512" y="88" width="300" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="512" y="88" width="155.3" height="10" fill="#f1e05a"/>
+<rect x="666.8" y="88" width="53.3" height="10" fill="#e34c26"/>
+<rect x="719.6" y="88" width="39.4" height="10" fill="#663399"/>
+<rect x="758.5" y="88" width="25.5" height="10" fill="#844FBA"/>
+<rect x="783.4" y="88" width="18.9" height="10" fill="#3572A5"/>
+<rect x="801.8" y="88" width="10.7" height="10" fill="#6e7681"/>
+</g>
+<circle cx="517" cy="123.5" r="5" fill="#f1e05a"/>
+<text class="s" x="529" y="128" font-size="13" fill="#e6edf3">JavaScript</text>
+<text class="s" x="654" y="128" font-size="13" text-anchor="end" fill="#9aa4b1">51.6%</text>
+<circle cx="667" cy="123.5" r="5" fill="#e34c26"/>
+<text class="s" x="679" y="128" font-size="13" fill="#e6edf3">HTML</text>
+<text class="s" x="804" y="128" font-size="13" text-anchor="end" fill="#9aa4b1">17.6%</text>
+<circle cx="517" cy="149.5" r="5" fill="#663399"/>
+<text class="s" x="529" y="154" font-size="13" fill="#e6edf3">CSS</text>
+<text class="s" x="654" y="154" font-size="13" text-anchor="end" fill="#9aa4b1">13.0%</text>
+<circle cx="667" cy="149.5" r="5" fill="#844FBA"/>
+<text class="s" x="679" y="154" font-size="13" fill="#e6edf3">HCL</text>
+<text class="s" x="804" y="154" font-size="13" text-anchor="end" fill="#9aa4b1">8.3%</text>
+<circle cx="517" cy="175.5" r="5" fill="#3572A5"/>
+<text class="s" x="529" y="180" font-size="13" fill="#e6edf3">Python</text>
+<text class="s" x="654" y="180" font-size="13" text-anchor="end" fill="#9aa4b1">6.1%</text>
+<circle cx="667" cy="175.5" r="5" fill="#6e7681"/>
+<text class="s" x="679" y="180" font-size="13" fill="#e6edf3">Other</text>
+<text class="s" x="804" y="180" font-size="13" text-anchor="end" fill="#9aa4b1">3.4%</text>
+<line x1="28" y1="204" x2="812" y2="204" stroke="#2a3340"/>
+<text class="s" x="28" y="230" font-size="12" fill="#9aa4b1">Contributions per week</text>
+<rect x="28" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="28" y="294" font-size="11" fill="#9aa4b1">Dec</text>
+<rect x="42.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="57.6" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="72.4" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="87.2" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="87.2" y="294" font-size="11" fill="#9aa4b1">Jan</text>
+<rect x="102" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="116.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="131.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="146.3" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="146.3" y="294" font-size="11" fill="#9aa4b1">Feb</text>
+<rect x="161.1" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="175.9" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="190.7" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="205.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="205.5" y="294" font-size="11" fill="#9aa4b1">Mar</text>
+<rect x="220.3" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="235.1" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="249.9" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="264.7" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="279.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="279.5" y="294" font-size="11" fill="#9aa4b1">Apr</text>
+<rect x="294.3" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="309.1" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="323.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="338.6" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="338.6" y="294" font-size="11" fill="#9aa4b1">May</text>
+<rect x="353.4" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="368.2" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="383" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="397.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="412.6" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="412.6" y="294" font-size="11" fill="#9aa4b1">Jun</text>
+<rect x="427.4" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="442.2" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="457" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="471.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="471.8" y="294" font-size="11" fill="#9aa4b1">Jul</text>
+<rect x="486.6" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="501.4" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="516.2" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="530.9" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="530.9" y="294" font-size="11" fill="#9aa4b1">Aug</text>
+<rect x="545.7" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="560.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="575.3" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="590.1" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="604.9" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="604.9" y="294" font-size="11" fill="#9aa4b1">Sep</text>
+<rect x="619.7" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="634.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="649.3" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="664.1" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="664.1" y="294" font-size="11" fill="#9aa4b1">Oct</text>
+<rect x="678.9" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="693.7" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="708.5" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="723.2" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<text class="s" x="723.2" y="294" font-size="11" fill="#9aa4b1">Nov</text>
+<rect x="738" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="752.8" y="273.5" width="11.3" height="2.5" rx="1.25" fill="#222b36"/>
+<rect x="767.6" y="268.6" width="11.3" height="7.4" rx="1.5" fill="#e8b84a" fill-opacity="0.48"/>
+<rect x="782.4" y="240" width="11.3" height="36" rx="1.5" fill="#e8b84a" fill-opacity="1.00"/>
+<rect x="797.2" y="253.2" width="11.3" height="22.8" rx="1.5" fill="#e8b84a" fill-opacity="0.76"/>
+<text class="s" x="797.2" y="294" font-size="11" fill="#9aa4b1">Dec</text>
+</svg>
