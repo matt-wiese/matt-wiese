@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#48 infra: add staging deploy variables to GitHub environment](https://github.com/matt-wiese/ginkgo-leaf/pull/48)<br><sub>merged Dec 11, 2026</sub>
-- [#47 infra: add GitHub OIDC deploy role for staging](https://github.com/matt-wiese/ginkgo-leaf/pull/47)<br><sub>merged Dec 10, 2026</sub>
-- [#46 infra: add security headers and noindex on staging](https://github.com/matt-wiese/ginkgo-leaf/pull/46)<br><sub>merged Dec 10, 2026</sub>
+- [#53 ci: pin CI workflow actions to commit SHAs](https://github.com/matt-wiese/ginkgo-leaf/pull/53)<br><sub>merged Dec 12, 2026</sub>
+- [#52 fix: lowercase the site assets folder](https://github.com/matt-wiese/ginkgo-leaf/pull/52)<br><sub>merged Dec 12, 2026</sub>
+- [#51 ci: pin deploy workflow actions to commit SHAs](https://github.com/matt-wiese/ginkgo-leaf/pull/51)<br><sub>merged Dec 12, 2026</sub>
 
 </td>
 </tr>
