@@ -18,7 +18,7 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 ### Now building: [Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf) [![CI](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml)
 
-> **Status:** GitHub setup now completed (December 2026). Nothing is for sale yet.
+> **Status:** December 2026. Foundations are in place, and the coming-soon page is live at ginkgo-leaf.com. Nothing is for sale yet.
 
 **Roadmap** · 0 of 5 milestones done
 
@@ -34,7 +34,7 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
-- [ADR 0006: Separate AWS accounts for staging and production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0006-aws-account-structure.md)
+- [ADR 0006: Separate AWS accounts for staging and production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0006-aws-account-structure.md)<br><sub>Accepted · Dec 6, 2026</sub>
 - [ADR 0005: Manage Google Workspace by hand, not with Terraform](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0005-manage-gws-by-hand.md)<br><sub>Accepted · Dec 5, 2026</sub>
 - [ADR 0004: Rename the project to Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0004-rename-to-ginkgo-leaf.md)<br><sub>Accepted · Nov 30, 2026</sub>
 
@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#53 ci: pin CI workflow actions to commit SHAs](https://github.com/matt-wiese/ginkgo-leaf/pull/53)<br><sub>merged Dec 12, 2026</sub>
-- [#52 fix: lowercase the site assets folder](https://github.com/matt-wiese/ginkgo-leaf/pull/52)<br><sub>merged Dec 12, 2026</sub>
-- [#51 ci: pin deploy workflow actions to commit SHAs](https://github.com/matt-wiese/ginkgo-leaf/pull/51)<br><sub>merged Dec 12, 2026</sub>
+- [#64 infra: centralize root access for member accounts](https://github.com/matt-wiese/ginkgo-leaf/pull/64)<br><sub>merged Dec 13, 2026</sub>
+- [#63 docs/refresh readme](https://github.com/matt-wiese/ginkgo-leaf/pull/63)<br><sub>merged Dec 13, 2026</sub>
+- [#62 docs: formatting and README status](https://github.com/matt-wiese/ginkgo-leaf/pull/62)<br><sub>merged Dec 13, 2026</sub>
 
 </td>
 </tr>
