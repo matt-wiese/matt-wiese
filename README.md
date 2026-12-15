@@ -18,11 +18,11 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 ### Now building: [Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf) [![CI](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml)
 
-> **Status:** December 2026. Foundations are in place, and the coming-soon page is live at ginkgo-leaf.com. Nothing is for sale yet.
+> **Status:** December 2026. Foundations are done: the coming-soon page is live at ginkgo-leaf.com, deployed through staging with an approval gate for production. Work on the storefront has started. Nothing is for sale yet.
 
-**Roadmap** · 0 of 5 milestones done
+**Roadmap** · 1 of 5 milestones done
 
-- [ ] **December: foundations.** GitHub, AWS accounts, Terraform state, DNS, a "coming soon" page
+- [x] **December: foundations.** GitHub, AWS accounts, Terraform state, DNS, a "coming soon" page
 - [ ] **January: the app.** Storefront and API skeleton; staging infrastructure
 - [ ] **February: orders end to end.** Checkout, webhooks, order emails in staging; production stood up
 - [ ] **March: reliability.** SLOs, alerting, canaries, runbooks, restore drills, game days
@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
-- [ADR 0006: Separate AWS accounts for staging and production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0006-aws-account-structure.md)<br><sub>Accepted · Dec 6, 2026</sub>
-- [ADR 0005: Manage Google Workspace by hand, not with Terraform](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0005-manage-gws-by-hand.md)<br><sub>Accepted · Dec 5, 2026</sub>
-- [ADR 0004: Rename the project to Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0004-rename-to-ginkgo-leaf.md)<br><sub>Accepted · Nov 30, 2026</sub>
+- [ADR 0011: Deploy pipeline: staging first, production on approval](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0011-deploy-pipeline.md)<br><sub>Accepted · Dec 14, 2026</sub>
+- [ADR 0010: Centralized root access for member accounts](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0010-centralized-root-access.md)<br><sub>Accepted · Dec 13, 2026</sub>
+- [ADR 0009: Staging is private behind HTTP Basic auth at CloudFront](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0009-private-staging.md)<br><sub>Accepted · Dec 13, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#64 infra: centralize root access for member accounts](https://github.com/matt-wiese/ginkgo-leaf/pull/64)<br><sub>merged Dec 13, 2026</sub>
-- [#63 docs/refresh readme](https://github.com/matt-wiese/ginkgo-leaf/pull/63)<br><sub>merged Dec 13, 2026</sub>
-- [#62 docs: formatting and README status](https://github.com/matt-wiese/ginkgo-leaf/pull/62)<br><sub>merged Dec 13, 2026</sub>
+- [#78 chore/storefront tests](https://github.com/matt-wiese/ginkgo-leaf/pull/78)<br><sub>merged Dec 14, 2026</sub>
+- [#77 chore: keep TypeScript on 6.x until typescript-eslint supports 7](https://github.com/matt-wiese/ginkgo-leaf/pull/77)<br><sub>merged Dec 14, 2026</sub>
+- [#76 feat: build the storefront shell with placeholders](https://github.com/matt-wiese/ginkgo-leaf/pull/76)<br><sub>merged Dec 14, 2026</sub>
 
 </td>
 </tr>
