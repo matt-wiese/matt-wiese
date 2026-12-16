@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
-- [ADR 0011: Deploy pipeline: staging first, production on approval](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0011-deploy-pipeline.md)<br><sub>Accepted · Dec 14, 2026</sub>
+- [ADR 0012: Build once, promote releases by choice](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0012-build-once-promote-by-choice.md)<br><sub>Accepted · Dec 14, 2026</sub>
+- [ADR 0011: Deploy pipeline: staging first, production on approval](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0011-deploy-pipeline.md)<br><sub>Accepted. Amended by ADR 0012 (how production gets its builds). · Dec 14, 2026</sub>
 - [ADR 0010: Centralized root access for member accounts](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0010-centralized-root-access.md)<br><sub>Accepted · Dec 13, 2026</sub>
-- [ADR 0009: Staging is private behind HTTP Basic auth at CloudFront](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0009-private-staging.md)<br><sub>Accepted · Dec 13, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#78 chore/storefront tests](https://github.com/matt-wiese/ginkgo-leaf/pull/78)<br><sub>merged Dec 14, 2026</sub>
-- [#77 chore: keep TypeScript on 6.x until typescript-eslint supports 7](https://github.com/matt-wiese/ginkgo-leaf/pull/77)<br><sub>merged Dec 14, 2026</sub>
-- [#76 feat: build the storefront shell with placeholders](https://github.com/matt-wiese/ginkgo-leaf/pull/76)<br><sub>merged Dec 14, 2026</sub>
+- [#82 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/82)<br><sub>merged Dec 15, 2026</sub>
+- [#81 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/81)<br><sub>merged Dec 15, 2026</sub>
+- [#80 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/80)<br><sub>merged Dec 15, 2026</sub>
 
 </td>
 </tr>
