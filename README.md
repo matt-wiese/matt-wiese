@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
+- [ADR 0014: The API's container image](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0014-api-container-image.md)<br><sub>Accepted · Dec 17, 2026</sub>
+- [ADR 0013: API on Fastify, TypeScript compiled for production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0013-api-on-fastify.md)<br><sub>Accepted · Dec 15, 2026</sub>
 - [ADR 0012: Build once, promote releases by choice](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0012-build-once-promote-by-choice.md)<br><sub>Accepted · Dec 14, 2026</sub>
-- [ADR 0011: Deploy pipeline: staging first, production on approval](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0011-deploy-pipeline.md)<br><sub>Accepted. Amended by ADR 0012 (how production gets its builds). · Dec 14, 2026</sub>
-- [ADR 0010: Centralized root access for member accounts](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0010-centralized-root-access.md)<br><sub>Accepted · Dec 13, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
+- [#84 feat: package the API as a container image](https://github.com/matt-wiese/ginkgo-leaf/pull/84)<br><sub>merged Dec 17, 2026</sub>
+- [#83 feat: scaffold the API with Fastify](https://github.com/matt-wiese/ginkgo-leaf/pull/83)<br><sub>merged Dec 17, 2026</sub>
 - [#82 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/82)<br><sub>merged Dec 15, 2026</sub>
-- [#81 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/81)<br><sub>merged Dec 15, 2026</sub>
-- [#80 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/80)<br><sub>merged Dec 15, 2026</sub>
 
 </td>
 </tr>
