@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
+- [ADR 0015: Container registry: ECR in each environment's account](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0015-container-registry.md)<br><sub>Accepted · Dec 17, 2026</sub>
 - [ADR 0014: The API's container image](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0014-api-container-image.md)<br><sub>Accepted · Dec 17, 2026</sub>
 - [ADR 0013: API on Fastify, TypeScript compiled for production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0013-api-on-fastify.md)<br><sub>Accepted · Dec 15, 2026</sub>
-- [ADR 0012: Build once, promote releases by choice](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0012-build-once-promote-by-choice.md)<br><sub>Accepted · Dec 14, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#84 feat: package the API as a container image](https://github.com/matt-wiese/ginkgo-leaf/pull/84)<br><sub>merged Dec 17, 2026</sub>
-- [#83 feat: scaffold the API with Fastify](https://github.com/matt-wiese/ginkgo-leaf/pull/83)<br><sub>merged Dec 17, 2026</sub>
-- [#82 ci: add a manual promotion to production](https://github.com/matt-wiese/ginkgo-leaf/pull/82)<br><sub>merged Dec 15, 2026</sub>
+- [#89 ci: push the API image to staging's registry](https://github.com/matt-wiese/ginkgo-leaf/pull/89)<br><sub>merged Dec 18, 2026</sub>
+- [#88 infra: add the API image workflow's variables](https://github.com/matt-wiese/ginkgo-leaf/pull/88)<br><sub>merged Dec 18, 2026</sub>
+- [#87 chore: bump vite from 8.4.3 to 8.4.4 in the npm-minor-and-patch group](https://github.com/matt-wiese/ginkgo-leaf/pull/87)<br><sub>merged Dec 18, 2026</sub>
 
 </td>
 </tr>
