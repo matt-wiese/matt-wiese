@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
-- [#90 ci: bump aws-actions/configure-aws-credentials from 6.3.2 to 6.3.3 in the github-actions group](https://github.com/matt-wiese/ginkgo-leaf/pull/90)<br><sub>merged Dec 21, 2026</sub>
-- [#89 ci: push the API image to staging's registry](https://github.com/matt-wiese/ginkgo-leaf/pull/89)<br><sub>merged Dec 18, 2026</sub>
-- [#88 infra: add the API image workflow's variables](https://github.com/matt-wiese/ginkgo-leaf/pull/88)<br><sub>merged Dec 18, 2026</sub>
+- [#93 fix: scan images using the registry-level setting](https://github.com/matt-wiese/ginkgo-leaf/pull/93)<br><sub>merged Dec 22, 2026</sub>
+- [#92 fix: push single-manifest API images so ECR can scan them](https://github.com/matt-wiese/ginkgo-leaf/pull/92)<br><sub>merged Dec 22, 2026</sub>
+- [#91 fix: make the API image scannable and harden it; refresh the API base image and strip setuid binaries](https://github.com/matt-wiese/ginkgo-leaf/pull/91)<br><sub>merged Dec 22, 2026</sub>
 
 </td>
 </tr>
