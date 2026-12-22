@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
+- [#90 ci: bump aws-actions/configure-aws-credentials from 6.3.2 to 6.3.3 in the github-actions group](https://github.com/matt-wiese/ginkgo-leaf/pull/90)<br><sub>merged Dec 21, 2026</sub>
 - [#89 ci: push the API image to staging's registry](https://github.com/matt-wiese/ginkgo-leaf/pull/89)<br><sub>merged Dec 18, 2026</sub>
 - [#88 infra: add the API image workflow's variables](https://github.com/matt-wiese/ginkgo-leaf/pull/88)<br><sub>merged Dec 18, 2026</sub>
-- [#87 chore: bump vite from 8.4.3 to 8.4.4 in the npm-minor-and-patch group](https://github.com/matt-wiese/ginkgo-leaf/pull/87)<br><sub>merged Dec 18, 2026</sub>
 
 </td>
 </tr>
