@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
+- [ADR 0016: Network and outbound access for the API](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0016-network-and-outbound-access.md)<br><sub>Accepted · Dec 22, 2026</sub>
 - [ADR 0015: Container registry: ECR in each environment's account](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0015-container-registry.md)<br><sub>Accepted · Dec 17, 2026</sub>
 - [ADR 0014: The API's container image](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0014-api-container-image.md)<br><sub>Accepted · Dec 17, 2026</sub>
-- [ADR 0013: API on Fastify, TypeScript compiled for production](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0013-api-on-fastify.md)<br><sub>Accepted · Dec 15, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#93 fix: scan images using the registry-level setting](https://github.com/matt-wiese/ginkgo-leaf/pull/93)<br><sub>merged Dec 22, 2026</sub>
-- [#92 fix: push single-manifest API images so ECR can scan them](https://github.com/matt-wiese/ginkgo-leaf/pull/92)<br><sub>merged Dec 22, 2026</sub>
-- [#91 fix: make the API image scannable and harden it; refresh the API base image and strip setuid binaries](https://github.com/matt-wiese/ginkgo-leaf/pull/91)<br><sub>merged Dec 22, 2026</sub>
+- [#96 fix: use only allowed characters in the NAT interface's description](https://github.com/matt-wiese/ginkgo-leaf/pull/96)<br><sub>merged Dec 22, 2026</sub>
+- [#95 infra: add a NAT instance for staging's private subnets](https://github.com/matt-wiese/ginkgo-leaf/pull/95)<br><sub>merged Dec 22, 2026</sub>
+- [#94 infra: add the staging network](https://github.com/matt-wiese/ginkgo-leaf/pull/94)<br><sub>merged Dec 22, 2026</sub>
 
 </td>
 </tr>
