@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
+- [#98 ci: build the API image for arm64](https://github.com/matt-wiese/ginkgo-leaf/pull/98)<br><sub>merged Dec 23, 2026</sub>
+- [#97 fix: give the NAT instance enough memory to install nftables](https://github.com/matt-wiese/ginkgo-leaf/pull/97)<br><sub>merged Dec 23, 2026</sub>
 - [#96 fix: use only allowed characters in the NAT interface's description](https://github.com/matt-wiese/ginkgo-leaf/pull/96)<br><sub>merged Dec 22, 2026</sub>
-- [#95 infra: add a NAT instance for staging's private subnets](https://github.com/matt-wiese/ginkgo-leaf/pull/95)<br><sub>merged Dec 22, 2026</sub>
-- [#94 infra: add the staging network](https://github.com/matt-wiese/ginkgo-leaf/pull/94)<br><sub>merged Dec 22, 2026</sub>
 
 </td>
 </tr>
