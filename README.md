@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
+- [ADR 0017: Running the API on ECS Fargate](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0017-api-on-ecs-fargate.md)<br><sub>Accepted · Dec 23, 2026</sub>
 - [ADR 0016: Network and outbound access for the API](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0016-network-and-outbound-access.md)<br><sub>Accepted · Dec 22, 2026</sub>
 - [ADR 0015: Container registry: ECR in each environment's account](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0015-container-registry.md)<br><sub>Accepted · Dec 17, 2026</sub>
-- [ADR 0014: The API's container image](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0014-api-container-image.md)<br><sub>Accepted · Dec 17, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#98 ci: build the API image for arm64](https://github.com/matt-wiese/ginkgo-leaf/pull/98)<br><sub>merged Dec 23, 2026</sub>
-- [#97 fix: give the NAT instance enough memory to install nftables](https://github.com/matt-wiese/ginkgo-leaf/pull/97)<br><sub>merged Dec 23, 2026</sub>
-- [#96 fix: use only allowed characters in the NAT interface's description](https://github.com/matt-wiese/ginkgo-leaf/pull/96)<br><sub>merged Dec 22, 2026</sub>
+- [#102 chore: bump the npm-minor-and-patch group with 4 updates](https://github.com/matt-wiese/ginkgo-leaf/pull/102)<br><sub>merged Dec 27, 2026</sub>
+- [#101 fix: pull the API's base image from ECR Public instead of Docker Hub](https://github.com/matt-wiese/ginkgo-leaf/pull/101)<br><sub>merged Dec 27, 2026</sub>
+- [#100 fix: spell out the task definition's empty defaults so plans stay clean](https://github.com/matt-wiese/ginkgo-leaf/pull/100)<br><sub>merged Dec 27, 2026</sub>
 
 </td>
 </tr>
