@@ -43,9 +43,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Recently merged**
 
+- [#103 chore: bump minimatch from 11.0.13 to 11.0.31](https://github.com/matt-wiese/ginkgo-leaf/pull/103)<br><sub>merged Dec 31, 2026</sub>
 - [#102 chore: bump the npm-minor-and-patch group with 4 updates](https://github.com/matt-wiese/ginkgo-leaf/pull/102)<br><sub>merged Dec 27, 2026</sub>
 - [#101 fix: pull the API's base image from ECR Public instead of Docker Hub](https://github.com/matt-wiese/ginkgo-leaf/pull/101)<br><sub>merged Dec 27, 2026</sub>
-- [#100 fix: spell out the task definition's empty defaults so plans stay clean](https://github.com/matt-wiese/ginkgo-leaf/pull/100)<br><sub>merged Dec 27, 2026</sub>
 
 </td>
 </tr>
