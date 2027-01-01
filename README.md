@@ -23,7 +23,7 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 **Roadmap** · 1 of 5 milestones done
 
 - [x] **December: foundations.** GitHub, AWS accounts, Terraform state, DNS, a "coming soon" page
-- [ ] **January: the app.** Storefront and API skeleton; staging infrastructure
+- [x] **January: the app.** Storefront and API skeleton; staging infrastructure
 - [ ] **February: orders end to end.** Checkout, webhooks, order emails in staging; production stood up
 - [ ] **March: reliability.** SLOs, alerting, canaries, runbooks, restore drills, game days
 - [ ] **April: launch.**
