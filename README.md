@@ -18,9 +18,9 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 ### Now building: [Ginkgo Leaf](https://github.com/matt-wiese/ginkgo-leaf) [![CI](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-wiese/ginkgo-leaf/actions/workflows/ci.yml)
 
-> **Status:** December 2026. Foundations are done: the coming-soon page is live at ginkgo-leaf.com, deployed through staging with an approval gate for production. Work on the storefront has started. Nothing is for sale yet.
+> **Status:** January 2027. The coming-soon page is live at ginkgo-leaf.com. Behind a login, staging runs the storefront (with placeholder artwork), the API and its database, and deploys the first two on every change. Nothing is for sale yet.
 
-**Roadmap** · 1 of 5 milestones done
+**Roadmap** · 2 of 5 milestones done
 
 - [x] **December: foundations.** GitHub, AWS accounts, Terraform state, DNS, a "coming soon" page
 - [x] **January: the app.** Storefront and API skeleton; staging infrastructure
@@ -34,18 +34,18 @@ I'm building [**Ginkgo Leaf**](https://ginkgo-leaf.com), a small shop for handma
 
 **Latest decisions**
 
-- [ADR 0017: Running the API on ECS Fargate](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0017-api-on-ecs-fargate.md)<br><sub>Accepted · Dec 23, 2026</sub>
-- [ADR 0016: Network and outbound access for the API](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0016-network-and-outbound-access.md)<br><sub>Accepted · Dec 22, 2026</sub>
-- [ADR 0015: Container registry: ECR in each environment's account](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0015-container-registry.md)<br><sub>Accepted · Dec 17, 2026</sub>
+- [ADR 0020: PostgreSQL on RDS](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0020-postgresql-on-rds.md)<br><sub>Accepted · Dec 31, 2026</sub>
+- [ADR 0019: Deploying the API from GitHub Actions](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0019-api-deploy-pipeline.md)<br><sub>Accepted · Dec 31, 2026</sub>
+- [ADR 0018: Reaching the API through CloudFront](https://github.com/matt-wiese/ginkgo-leaf/blob/main/docs/adr/0018-api-through-cloudfront.md)<br><sub>Accepted · Dec 27, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Recently merged**
 
-- [#103 chore: bump minimatch from 11.0.13 to 11.0.31](https://github.com/matt-wiese/ginkgo-leaf/pull/103)<br><sub>merged Dec 31, 2026</sub>
-- [#102 chore: bump the npm-minor-and-patch group with 4 updates](https://github.com/matt-wiese/ginkgo-leaf/pull/102)<br><sub>merged Dec 27, 2026</sub>
-- [#101 fix: pull the API's base image from ECR Public instead of Docker Hub](https://github.com/matt-wiese/ginkgo-leaf/pull/101)<br><sub>merged Dec 27, 2026</sub>
+- [#114 docs: mark January's work as done](https://github.com/matt-wiese/ginkgo-leaf/pull/114)<br><sub>merged Dec 31, 2026</sub>
+- [#113 infra: add the staging database](https://github.com/matt-wiese/ginkgo-leaf/pull/113)<br><sub>merged Dec 31, 2026</sub>
+- [#112 ci: deploy the API to staging on every change](https://github.com/matt-wiese/ginkgo-leaf/pull/112)<br><sub>merged Dec 31, 2026</sub>
 
 </td>
 </tr>
